@@ -1,0 +1,6 @@
+alternanciaCircular|10
+processo-0|0|60|24
+processo-1|1|40|33
+processo-2|2|70|89
+processo-3|3|70|50
+processo-4|4|10|66
